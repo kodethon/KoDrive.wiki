@@ -1,0 +1,1 @@
+The `sys` subcommands manage system-wide configuration.
