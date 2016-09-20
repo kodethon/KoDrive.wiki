@@ -20,7 +20,6 @@ The sharer then:
 2. Authorizes a receiver to that directory (```-a``` stands for ```--add```).
   ```sh
   $ kodrive dir auth -a <RECEIVER-SYSTEM-KEY> <PATH>
-  $ kodrive dir auth -l
   ```
 
   * _**Note**: ```kodrive dir auth -l``` is optional and can be used before and after de/authorizing devices to see who has access to which directories._
