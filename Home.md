@@ -1,1 +1,1 @@
-Welcome to the KoDrive wiki!
+KoDrive is a command line tool to synchronize files and directories across different devices.
