@@ -1,5 +1,5 @@
 By default, all daemons are in client mode.
-For normal use cases, use **_Client-Client_** synchronization described in the [Getting Started] section. Server mode can be advantageous for quick sharing and syncing from a single device such as a secure server, but can be dangerous if misused. Note that **_Server-Client_** connections will not work if the device in Server mode does not allow direct or open connections.
+For normal use cases, use **_Client-Client_** synchronization described in the [Getting Started](https://github.com/jvlythical/kodrive/wiki/Getting-Started) section. Server mode can be advantageous for quick sharing and syncing from a single device such as a secure server, but can be dangerous if misused. Note that **_Server-Client_** connections will not work if the device in Server mode does not allow direct or open connections.
 
 _**CAUTION**: **Server-Client** connections can be unsecure and can lead to potential security risks if used improperly._
 
