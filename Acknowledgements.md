@@ -1,1 +1,1 @@
-[Syncthing](https://github.com/syncthing/syncthing)
+* [Syncthing](https://github.com/syncthing/syncthing)
