@@ -21,8 +21,6 @@ The sharer then:
   ```sh
   $ kodrive dir auth -a <RECEIVER-SYSTEM-KEY> <PATH>
   ```
-
-  * _**Note**: ```kodrive dir auth -l``` is optional and can be used before and after de/authorizing devices to see who has access to which directories._
 3. Gets the key which the receiver will need to link.
 
   ```sh
