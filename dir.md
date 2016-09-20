@@ -2,4 +2,4 @@ This subcommand makes a directory shareable and adds it to the `Kodrive` list. T
 
 Usage: `kodrive dir add <PATH>`
 
-NOTE: [`auth`](https://github.com/jvlythical/kodrive/wiki/auth) adds the directory if it has not been added yet.
+_**NOTE: [`auth`](https://github.com/jvlythical/kodrive/wiki/auth) adds the directory if it has not been added yet.**_
