@@ -1,5 +1,5 @@
 ## Receiving/Sharing Directories in Detail
-_**CAUTION**: If you decide to skip this section, please continue on to the Conflicts section._
+_**CAUTION**: If you decide to skip this section, please continue on to the [Conflicts](https://github.com/Jvlythical/KoDrive/wiki/Conflicts) section._
 
 _**Note**: 'Sharer' refers to the person that is sharing their directory and 'receiver' refers to the person that the 'sharer' is sharing their directory with._
 
