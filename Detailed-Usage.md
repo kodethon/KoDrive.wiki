@@ -35,7 +35,7 @@ _**Note**: When there are multiple receivers, the sharer will need to authorize 
 
 The receiver(s) then link to the sharer **in the directory** where they would like to save the files:
 
-_**CAUTION**: linking will merge the 2 directories so that the sharer and receiver will have access to **everything in BOTH** directories. This can lead to the sharing of sensitive data as well as conflicts if there are files with the same name. It is recommended for a receiver to link while in an empty directory. See [conflicts](https://github.com/Jvlythical/KoDrive#conflicts) for more information._
+_**CAUTION**: linking will merge the 2 directories so that the sharer and receiver will have access to **everything in BOTH** directories. This can lead to the sharing of sensitive data as well as conflicts if there are files with the same name. It is recommended for a receiver to link while in an empty directory. See [conflicts](https://github.com/Jvlythical/KoDrive/wiki/Conflicts) for more information._
 
 ```sh
 $ kodrive link <DIRECTORY-KEY>
