@@ -1,1 +1,1 @@
-The `sys` subcommands manage system-wide configuration.
+The `sys` subcommands manage system-wide configuration and control over the `KoDrive` daemon.
