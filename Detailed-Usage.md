@@ -17,12 +17,13 @@ The sharer then:
   ```
 
   * _**Note**: ```kodrive ls``` is optional and can be used before and/or after adding and freeing directories to verify._
+
 2. Authorizes a receiver to that directory (```-a``` stands for ```--add```).
   ```sh
   $ kodrive dir auth -a <RECEIVER-SYSTEM-KEY> <PATH>
   ```
-3. Gets the key which the receiver will need to link.
 
+3. Gets the key which the receiver will need to link.
   ```sh
   $ kodrive dir key <PATH>
   ```
