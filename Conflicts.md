@@ -8,3 +8,5 @@ It will be up to the users to resolve conflicts and update files. It is advised 
 
 Please note that if users modify conflict files, it is possible to end up with conflicting conflict files.
 Those will be named as ```sync-conflict-...sync-conflict -...-sync-conflict``` files.
+
+Adapted from [Syncthing's FAQ](https://docs.syncthing.net/users/faq.html?highlight=conflicts).
