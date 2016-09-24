@@ -1,1 +1,1 @@
-This command allows management of directory settings such as making a directory sharable, displaying its information and getting its key.
+This command allows management of directory settings such as making a directory sharable, displaying its information and getting its key. `dir` is shorthand for 'directory.'
