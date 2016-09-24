@@ -1,6 +1,6 @@
 ### Conflicts
 
-_**CAUTION**: KoDrive will not automatically start when your computer boots up, please start KoDrive to avoid potential conflicts._
+**_CAUTION: as of `v0.9.96`, `KoDrive` will only start automatically on login on Mac OSX. The Linux autostart is TBA. If you are running Linux, please start KoDrive upon login to avoid potential conflicts._**
 
 If a file is modified on different devices simultaneously or files with the same name in different directories are synchronized, the file on the device with the larger value of the first 63 bits for their device ID will be marked as the conflicting file. The file will be renamed to ```<filename>.sync- conflict-<date>-<time>.<ext>```
 
